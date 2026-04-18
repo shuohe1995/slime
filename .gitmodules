@@ -1,0 +1,3 @@
+[submodule "xbench-evals"]
+	path = xbench-evals
+	url = https://github.com/xbench-ai/xbench-evals.git
